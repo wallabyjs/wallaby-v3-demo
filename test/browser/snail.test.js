@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { Snail } from '../src/snail';
+import { Snail } from '../../src/snail';
 
 // This test is slow.
 // When the cache is cold, during execution the test will show as grey, with no ETA.
@@ -14,6 +14,7 @@ describe('snail', () => {
     const before = Date.now();
     await snail.move();
     const after = Date.now();
-    expect(after - before > 4500).toBe(true);
+    console.table('SNAIL LOGGING');
+    expect(after - before > 300).toBe(true);
   });
 });

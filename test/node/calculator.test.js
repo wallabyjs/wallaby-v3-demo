@@ -1,11 +1,13 @@
 import { it, expect } from 'vitest';
-import { add, multiply, slowFibonacci } from '../src/calculator'
+import { add, multiply, slowFibonacci } from '../../src/calculator'
 
 it('adds numbers', () => {
+  const foo = 'bar'; //?
   expect(add(1, 2)).toBe(3);
 });
 
 it('multiplies numbers', () => {
+  console.log(new Date());
   expect(multiply(3, 2)).toBe(6);
 });
 
@@ -14,5 +16,8 @@ it('is slow for larger numbers', () => {
   // values larger than 40 will be rejected, as they will result in very
   // lengthy execution times (Vitest's 5000ms timeout only applies to async code;
   // it will not interrupt a hot test like this)
-  expect(slowFibonacci(25)).toBe(75025)
+  console.table('calculator logging');
+  const f = 123; //?
+  console.log(new Date());
+  expect(slowFibonacci(25)).toBe(75025);
 });

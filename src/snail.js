@@ -4,7 +4,7 @@ export class Snail {
     const journeyStart = Date.now();
     await new Promise((r) => {
       // with default config, values from around 5000+ will result in timeouts
-      setTimeout(() => r(), 4500);
+      setTimeout(() => r(), 400);
     });
     console.log(`moved for ${Date.now() - journeyStart}ms`);
   }
